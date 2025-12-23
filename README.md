@@ -1,0 +1,1 @@
+The python workbook to reproduce the results of the matters arising submission is steadyAA_Zhou2024_clean.ipynb in the folder scripts. The GISTEMP, HadCRUT and BEST datasets need to be downloaded and the paths adjusted before executing the script.
